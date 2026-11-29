@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-rejeitada-que-ouve-os-dragoes",
+    titulo: "A Rejeitada Que Ouve os Dragões",
+    subtitulo: "A Filha do Grão-Duque",
+    generos: ["Fantasia", "Dragões", "Família"],
+    duracao: "1h01",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Num reino onde a marca do dragão é tudo, Sofia nasceu sem ela. Aos 12 anos, depois de três testes fracassados, é expulsa pela própria família e passa a viver nas ruas, roubando a ração dos dragões para sobreviver. Mas Sofia tem um dom que ninguém conhece: ela ouve os dragões. Quando salva a dragoa dourada do temido Grão-Duque Ricardo Montenegro, ele faz uma pergunta que vai mudar o destino do reino inteiro: “Quer ser a minha filha?”",
+    capa: "capas/a-rejeitada-que-ouve-os-dragoes.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=iUIahW",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "a-rejeitada-que-ouve-os-dragoes/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "a-rejeitada-que-ouve-os-dragoes/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "a-rejeitada-que-ouve-os-dragoes/ep3.mp4" }
+    ]
+  },
+  {
     id: "um-pecado-chamado-amor",
     titulo: "Um Pecado Chamado Amor",
     subtitulo: "A Noiva do Rei da Máfia",
