@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "apaixonada-pelo-principe-da-academia-de-magia-sombria",
+    titulo: "Apaixonada pelo Príncipe da Academia de Magia Sombria",
+    subtitulo: "O Príncipe Demônio",
+    generos: ["Romance", "Fantasia", "Academia"],
+    duracao: "1h00",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Num mundo dominado por demônios, Marina perdeu os pais num ataque e jurou provar que os humanos merecem viver. Um ano depois, ela entra na Academia Vale do Éden — a escola de elite das criaturas que mais odeia — e vira o alvo de Renata, a herdeira mais cruel da academia. Mas o pior ainda está por vir: quem divide o dormitório com ela é Damian, o príncipe demônio mais perigoso do reino. O que Marina não sabe é que foi ele quem a salvou naquela noite… e que ela não é tão humana quanto pensa.",
+    capa: "capas/apaixonada-pelo-principe-da-academia-de-magia-sombria.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=nipGMD",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "apaixonada-pelo-principe-da-academia-de-magia-sombria/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "apaixonada-pelo-principe-da-academia-de-magia-sombria/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "apaixonada-pelo-principe-da-academia-de-magia-sombria/ep3.mp4" }
+    ]
+  },
+  {
     id: "a-rejeitada-que-ouve-os-dragoes",
     titulo: "A Rejeitada Que Ouve os Dragões",
     subtitulo: "A Filha do Grão-Duque",
