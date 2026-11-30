@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-rainha-banida",
+    titulo: "A Rainha Banida",
+    subtitulo: "A Esposa do Rei Alfa do Norte",
+    generos: ["Romance", "Lobisomem", "Vingança"],
+    duracao: "1h02",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "No dia do casamento com o alfa que amou por 18 anos, Serena é acusada de traição pela amante grávida dele. Lorenzo duvida dela, o bebê do casal é perdido e ela é banida da alcateia. Destruída, Serena aceita se casar com o homem que todos os alfas temem: o implacável Rei Alfa do Norte. Três anos depois, ela volta como rainha — com um filho nos braços e um reino inteiro do seu lado. E agora é a vez de Lorenzo descobrir o que perdeu.",
+    capa: "capas/a-rainha-banida.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=Vlz2iO",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "a-rainha-banida/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "a-rainha-banida/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "a-rainha-banida/ep3.mp4" }
+    ]
+  },
+  {
     id: "apaixonada-pelo-principe-da-academia-de-magia-sombria",
     titulo: "Apaixonada pelo Príncipe da Academia de Magia Sombria",
     subtitulo: "O Príncipe Demônio",
