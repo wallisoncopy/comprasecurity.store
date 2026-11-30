@@ -22,6 +22,25 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-ceo-que-sentiu-minha-gravidez",
+    titulo: "O CEO Que Sentiu Minha Gravidez",
+    subtitulo: "Grávida de Trigêmeos",
+    generos: ["Romance", "CEO", "Gravidez"],
+    duracao: "1h51",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Lila é uma funcionária humilde, vinda do interior, lutando para ser efetivada na multinacional do Grupo Vaughn. Depois de uma noite inesperada com o CEO Hayden Vaughn, ela descobre que está grávida de trigêmeos — e que a gravidez é de alto risco. O que ela não sabe é que a linhagem Vaughn tem um segredo: quando o herdeiro encontra a parceira destinada, ele passa a sentir tudo o que ela sente. Os enjoos, as cólicas, a dor… E agora o CEO mais frio da cidade vai descobrir quem é a mãe dos seus filhos.",
+    capa: "capas/o-ceo-que-sentiu-minha-gravidez.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=Ai5Bbs",
+    episodios: [
+      { titulo: "Parte 1", duracao: "22 min", video: "o-ceo-que-sentiu-minha-gravidez/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "22 min", video: "o-ceo-que-sentiu-minha-gravidez/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "22 min", video: "o-ceo-que-sentiu-minha-gravidez/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "22 min", video: "o-ceo-que-sentiu-minha-gravidez/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "22 min", video: "o-ceo-que-sentiu-minha-gravidez/ep5.mp4" }
+    ]
+  },
+  {
     id: "a-rainha-banida",
     titulo: "A Rainha Banida",
     subtitulo: "A Esposa do Rei Alfa do Norte",
