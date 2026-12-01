@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "renasci-como-a-herdeira-humilhada-continuo-rainha-da-mafia",
+    titulo: "Renasci como a Herdeira Humilhada",
+    subtitulo: "Continuo Rainha da Máfia",
+    generos: ["Máfia", "Renascimento", "Vingança"],
+    duracao: "1h18",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Rosetta Romano era a rainha do Sindicato Phoenix — a mulher mais temida da máfia. Até morrer num acidente e acordar no corpo de Teresa, uma estudante tratada como lixo pela própria família rica: humilhada pelos pais, pelo irmão e pela irmã adotiva que armou tudo contra ela. Eles acham que Teresa ainda é a garota fraca de sempre. Não fazem ideia de quem está por trás daquele rosto… e agora quem manda é ela.",
+    capa: "capas/renasci-como-a-herdeira-humilhada-continuo-rainha-da-mafia.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=B5IXFD",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "renasci-como-a-herdeira-humilhada-continuo-rainha-da-mafia/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "renasci-como-a-herdeira-humilhada-continuo-rainha-da-mafia/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "renasci-como-a-herdeira-humilhada-continuo-rainha-da-mafia/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "renasci-como-a-herdeira-humilhada-continuo-rainha-da-mafia/ep4.mp4" }
+    ]
+  },
+  {
     id: "o-ceo-que-sentiu-minha-gravidez",
     titulo: "O CEO Que Sentiu Minha Gravidez",
     subtitulo: "Grávida de Trigêmeos",
