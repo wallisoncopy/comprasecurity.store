@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "minha-bela-adormecida-bilionaria",
+    titulo: "Minha Bela Adormecida Bilionária",
+    subtitulo: "Casei com uma Bilionária em Coma",
+    generos: ["Romance", "Bilionária", "Casamento por Contrato"],
+    duracao: "1h16",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Miles é um recém-formado sem dinheiro, tentando pagar a cirurgia do tio, quando uma senhora milionária faz uma proposta absurda: meio milhão de dólares para ele se casar com a irmã dela, Victoria, que está em coma e com menos de um mês de vida. Ele aceita achando que vai casar com uma senhora de 50 anos… e se depara com uma jovem linda, adormecida. Se ela acordar, o prêmio é de 5 milhões. Mas o que começou por dinheiro vira amor de verdade — e Miles vai fazer de tudo para trazer sua bela adormecida de volta.",
+    capa: "capas/minha-bela-adormecida-bilionaria.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=Ef6kyA",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "minha-bela-adormecida-bilionaria/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "minha-bela-adormecida-bilionaria/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "minha-bela-adormecida-bilionaria/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "19 min", video: "minha-bela-adormecida-bilionaria/ep4.mp4" }
+    ]
+  },
+  {
     id: "trairam-a-herdeira-errada",
     titulo: "Traíram a Herdeira Errada",
     subtitulo: "A Noiva da Cadeira de Rodas",
