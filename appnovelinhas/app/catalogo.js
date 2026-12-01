@@ -22,6 +22,25 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "trairam-a-herdeira-errada",
+    titulo: "Traíram a Herdeira Errada",
+    subtitulo: "A Noiva da Cadeira de Rodas",
+    generos: ["Romance", "Bilionário", "Vingança"],
+    duracao: "1h40",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Por três anos, Alice fingiu estar presa a uma cadeira de rodas para testar o amor do noivo, Nathan. Na véspera do casamento, ela descobre que ele a trai com a própria madrinha — e que os dois fizeram um seguro de vida milionário para quando ela morrer. O que eles não sabem é que o pai de Alice está no topo da Forbes há 20 anos… e que amanhã, no altar, ela vai se levantar daquela cadeira na frente de todo mundo.",
+    capa: "capas/trairam-a-herdeira-errada.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=PExXQB",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "trairam-a-herdeira-errada/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "trairam-a-herdeira-errada/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "trairam-a-herdeira-errada/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "trairam-a-herdeira-errada/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "20 min", video: "trairam-a-herdeira-errada/ep5.mp4" }
+    ]
+  },
+  {
     id: "renasci-como-a-herdeira-humilhada-continuo-rainha-da-mafia",
     titulo: "Renasci como a Herdeira Humilhada",
     subtitulo: "Continuo Rainha da Máfia",
