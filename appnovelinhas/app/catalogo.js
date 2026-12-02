@@ -22,6 +22,29 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-amor-comeca-no-casamento",
+    titulo: "O Amor Começa no Casamento",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Casamento"],
+    duracao: "3h40",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Sofia casou com o poderoso herdeiro Ricardo no lugar da irmã para salvar a família. Em casa, são dois estranhos, mas tudo muda quando ela precisa entrevistar o próprio marido no trabalho! Ela tenta fingir que é solteira, mas ele não facilita e fica cheio de ciúme. O que começou como um contrato vira um romance de verdade. Entre brigas e segredos, eles descobrem que, mesmo com as máscaras caídas, são o par perfeito um para o outro. Uma história de amor, redenção e muita química!",
+    capa: "capas/o-amor-comeca-no-casamento.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=86fPOP",
+    episodios: [
+      { titulo: "Parte 1", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep5.mp4" },
+      { titulo: "Parte 6", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep6.mp4" },
+      { titulo: "Parte 7", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep7.mp4" },
+      { titulo: "Parte 8", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep8.mp4" },
+      { titulo: "Parte 9", duracao: "24 min", video: "o-amor-comeca-no-casamento/ep9.mp4" }
+    ]
+  },
+  {
     id: "minha-bela-adormecida-bilionaria",
     titulo: "Minha Bela Adormecida Bilionária",
     subtitulo: "Casei com uma Bilionária em Coma",
