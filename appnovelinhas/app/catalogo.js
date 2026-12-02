@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-esposa-que-voce-desprezou-e-a-maior-cavaleira-de-dragoes",
+    titulo: "A Esposa Que Você Desprezou É a Maior Cavaleira de Dragões",
+    subtitulo: "",
+    generos: ["Romance", "Fantasia"],
+    duracao: "1h21",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Por três anos, Helena segurou a casa e a tribo do Otávio. Mas depois que ela dá à luz, ele fica perto demais da Vitória, a guerreira que ele chama de \"só uma amiga\". Helena pede o divórcio e sobe de esposa ignorada a maior cavaleira de dragão do continente. Voando, ela conhece o Caio, um homem que vê o valor dela. Agora, a vida da Helena é dela.",
+    capa: "capas/a-esposa-que-voce-desprezou-e-a-maior-cavaleira-de-dragoes.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=mCFq7j",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "a-esposa-que-voce-desprezou-e-a-maior-cavaleira-de-dragoes/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "a-esposa-que-voce-desprezou-e-a-maior-cavaleira-de-dragoes/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "a-esposa-que-voce-desprezou-e-a-maior-cavaleira-de-dragoes/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "a-esposa-que-voce-desprezou-e-a-maior-cavaleira-de-dragoes/ep4.mp4" }
+    ]
+  },
+  {
     id: "o-amor-comeca-no-casamento",
     titulo: "O Amor Começa no Casamento",
     subtitulo: "",
