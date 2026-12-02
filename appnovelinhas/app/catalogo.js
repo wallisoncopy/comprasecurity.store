@@ -22,24 +22,6 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
-    id: "me-apaixonei-pelo-mafioso-que-matou-meu-noivo",
-    titulo: "Me Apaixonei pelo Mafioso que Matou Meu Noivo",
-    subtitulo: "",
-    generos: ["Romance", "Máfia", "Gravidez", "Casamento"],
-    duracao: "1h23",
-    idioma: "Dublado",
-    novo: true,
-    sinopse: "No dia do casamento, o mafioso Cesare mata o noivo e a família de Helena, para depois forçá-la a se casar com ele. Após sete anos suportando sua obsessão cruel, Helena finge a própria morte e foge grávida. Mas Cesare vai atrás dela, e uma verdade sangrenta destrói tudo em que ela sempre acreditou...",
-    capa: "capas/me-apaixonei-pelo-mafioso-que-matou-meu-noivo.jpg",
-    checkout: "https://pay.lowify.com.br/checkout?product_id=sa0POJ",
-    episodios: [
-      { titulo: "Parte 1", duracao: "20 min", video: "me-apaixonei-pelo-mafioso-que-matou-meu-noivo/ep1.mp4" },
-      { titulo: "Parte 2", duracao: "20 min", video: "me-apaixonei-pelo-mafioso-que-matou-meu-noivo/ep2.mp4" },
-      { titulo: "Parte 3", duracao: "20 min", video: "me-apaixonei-pelo-mafioso-que-matou-meu-noivo/ep3.mp4" },
-      { titulo: "Parte 4", duracao: "20 min", video: "me-apaixonei-pelo-mafioso-que-matou-meu-noivo/ep4.mp4" }
-    ]
-  },
-  {
     id: "a-esposa-que-voce-desprezou-e-a-maior-cavaleira-de-dragoes",
     titulo: "A Esposa Que Você Desprezou É a Maior Cavaleira de Dragões",
     subtitulo: "",
