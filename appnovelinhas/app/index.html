@@ -93,6 +93,17 @@
   .ep .pl{margin-left:auto;width:36px;height:36px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 
   /* player */
+  .partes{position:absolute;top:calc(12px + env(safe-area-inset-top));left:60px;right:12px;z-index:3;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+  .partes::-webkit-scrollbar{display:none}
+  .partes button{flex-shrink:0;height:38px;padding:0 14px;border-radius:19px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:14px;font-weight:700}
+  .partes button.on{background:var(--gold);border-color:var(--gold);color:#111}
+  .prox{position:absolute;inset:0;z-index:2;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 24px 40px;background:rgba(5,5,12,.93)}
+  .prox.on{display:flex}
+  .prox img{width:132px;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:12px;margin-bottom:18px}
+  .prox p{color:#cfcfe0;font-size:16px;margin-bottom:6px}
+  .prox h3{font-size:24px;font-weight:800;margin-bottom:20px}
+  .prox .ir{width:100%;max-width:340px;min-height:60px;border-radius:14px;background:var(--gold);color:#111;font-size:19px;font-weight:800}
+  .prox small{display:block;min-height:20px;margin:14px 0 0;color:#cfcfe0;font-size:15px}
   .ply{position:fixed;inset:0;z-index:60;background:#000;display:none;align-items:center;justify-content:center}
   .ply.on{display:flex}
   .ply video{width:100%;height:100%;max-width:520px;object-fit:contain;background:#000}
@@ -170,6 +181,8 @@
   <button class="back" id="ply-x" aria-label="Voltar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg></button>
   <!-- x-webkit-airplay: botão AirPlay no iPhone; Chrome/Android mostra "Transmitir" nos controles nativos -->
   <video id="vid" controls playsinline preload="metadata" x-webkit-airplay="allow"></video>
+  <div class="partes" id="partes"></div>
+  <div class="prox" id="prox"><img id="prox-c" alt=""><p id="prox-p"></p><h3 id="prox-h"></h3><button class="ir" id="prox-b"></button><small id="prox-s"></small></div>
   <p class="ply-err" id="ply-err">Não foi possível carregar este episódio agora. Verifique sua internet e tente de novo 🙏</p>
 </div>
 
@@ -393,34 +406,64 @@ window.__app=function(){
     $('det-in').innerHTML='<div class="det-top"><button class="back" data-back><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg></button><img src="'+esc(s.capa)+'" alt=""></div>'+
       '<div class="det-c"><h2>'+esc(s.titulo)+'</h2><h3>'+esc(s.subtitulo||'')+'</h3>'+
       '<p class="meta">'+[s.idioma,s.duracao].concat(s.generos||[]).filter(Boolean).map(esc).join(' · ')+'</p>'+
-      '<button class="bplay" data-play="'+s.id+'">'+(liberada(s)?'<svg width="16" height="16" viewBox="0 0 24 24" fill="#111"><path d="M7 4v16l13-8z"/></svg>'+(p>1&&p<97?'Continuar':'Assistir agora'):'🔒 Desbloquear')+'</button>'+
+      '<button class="bplay" data-play="'+s.id+'">'+(liberada(s)?'<svg width="16" height="16" viewBox="0 0 24 24" fill="#111"><path d="M7 4v16l13-8z"/></svg>'+(p>1&&p<97?'Continuar'+(eps(s).length>1?' · Parte '+((prog[s.id].e||0)+1):''):'Assistir agora'):'🔒 Desbloquear')+'</button>'+
       '<button class="bfav" data-fav="'+s.id+'">'+(f?'✓ Na minha lista':'+ Minha lista')+'</button>'+
       '<p class="sin">'+esc(s.sinopse||'')+'</p>'+
-      '<p class="ep-t">Episódios</p>'+eps(s).map(function(ep,i){var pr=prog[s.id],at=pr&&(pr.e||0)===i&&!pr.fim;
+      '<p class="ep-t">'+(eps(s).length>1?'Esta novelinha tem '+eps(s).length+' partes 👇':'Episódios')+'</p>'+eps(s).map(function(ep,i){var pr=prog[s.id],at=pr&&(pr.e||0)===i&&!pr.fim;
         return '<button class="ep" style="margin-bottom:8px" data-play="'+s.id+'" data-ep="'+i+'"><img src="'+esc(s.capa)+'" alt=""><div><b>'+esc(ep.titulo||('Episódio '+(i+1)))+'</b><span>'+esc(ep.duracao||'')+(at?' · assistindo':'')+'</span></div><span class="pl">'+(liberada(s)?'<svg width="14" height="14" viewBox="0 0 24 24" fill="#111"><path d="M7 4v16l13-8z"/></svg>':'🔒')+'</span></button>'}).join('')+'</div>';
     $('det').classList.add('on'); $('det').scrollTop=0;
   }
 
   var vid=$('vid'), tocando=null, epAtual=0, salvo=0;
-  function play(id,e){
+  /* partes: botões no topo do player + aviso "Assistir a Parte N" quando uma parte acaba */
+  var proxT=null;
+  function fecharProx(){clearInterval(proxT);$('prox').classList.remove('on')}
+  function mostrarPartes(){var n=eps(tocando).length;
+    $('partes').innerHTML=n>1?eps(tocando).map(function(x,i){return '<button data-parte="'+i+'"'+(i===epAtual?' class="on"':'')+'>Parte '+(i+1)+'</button>'}).join(''):'';
+    var on=$('partes').querySelector('.on');if(on)$('partes').scrollLeft=on.offsetLeft-60}
+  // e = parte que vai tocar; auto = começa sozinha em 5 s (sem auto: o celular bloqueou, precisa do toque)
+  function mostrarProx(e,auto){
+    var id=tocando.id,n=5; clearInterval(proxT);
+    try{if(document.fullscreenElement)document.exitFullscreen();else if(vid.webkitDisplayingFullscreen)vid.webkitExitFullscreen()}catch(x){}
+    $('prox-c').src=tocando.capa; $('prox-p').textContent='Acabou a Parte '+e+' de '+eps(tocando).length; $('prox-h').textContent='A história continua…';
+    $('prox-b').textContent='▶ Assistir a Parte '+(e+1);
+    $('prox-b').onclick=function(){fecharProx();play(id,e)};
+    $('prox-s').textContent=auto?'Começa sozinha em '+n+'…':'Toque no botão para continuar';
+    $('prox').classList.add('on');
+    if(auto) proxT=setInterval(function(){n--;if(n>0){$('prox-s').textContent='Começa sozinha em '+n+'…';return}fecharProx();play(id,e,true)},1000);
+  }
+  $('partes').addEventListener('click',function(x){var b=x.target.closest('[data-parte]');if(b&&tocando&&(+b.dataset.parte!==epAtual||$('prox').classList.contains('on')))play(tocando.id,b.dataset.parte)});
+  function play(id,e,auto){
     var s=C.find(function(x){return x.id===id}); if(!s) return;
     // ainda não entrou: primeiro o LOGIN (quem comprou não pode achar que "não liberou"); oferta fica como opção
     if(!liberada(s)){ if(!tok) abrirLogin('Já comprou? Digite o e-mail ou telefone que você usou na compra para assistir.',s); else oferta(s); return }
     // links assinados expiram: renova antes de tocar se estiverem velhos
-    if(Date.now()>linksAte){ return atualizar().then(function(){ if(liberada(s)) play(id,e) }) }
+    if(Date.now()>linksAte){ return atualizar().then(function(){ if(liberada(s)) play(id,e,auto) }) }
     var p=prog[s.id], lista=eps(s);
     if(e==null||e==='') e=(p&&!p.fim)?(p.e||0):0; e=+e;
     var ep=lista[e], src=ep&&links[ep.video];
-    tocando=s; epAtual=e; $('ply-err').style.display='none'; vid.style.display='';
+    tocando=s; epAtual=e; fecharProx(); $('ply-err').style.display='none'; vid.style.display='';
     $('ply').classList.add('on');
+    mostrarPartes();
     if(!src){vid.style.display='none';$('ply-err').style.display='block';return}
     vid.src=src;
     vid.onloadedmetadata=function(){if(p&&!p.fim&&(p.e||0)===e&&p.t&&p.t<vid.duration-15)vid.currentTime=p.t};
-    vid.play().catch(function(){});
+    // troca automática bloqueada pelo celular: em vez de tela parada, mostra o botão da parte
+    var travou=function(){if(auto&&tocando===s&&epAtual===e&&vid.paused&&vid.currentTime<1)mostrarProx(e,false)};
+    vid.play().catch(function(x){if(x&&x.name==='NotAllowedError')travou()});
+    if(auto)setTimeout(travou,4000);
   }
-  function salvar(){if(!tocando||!vid.duration)return;prog[tocando.id]={e:epAtual,t:vid.currentTime,d:vid.duration};store.set('prog',prog)}
+  function salvar(){if(!tocando||!vid.duration)return;
+    // parte praticamente no fim: "Continuar" abre a PRÓXIMA (antes voltava ao começo da mesma)
+    if(vid.duration-vid.currentTime<15){
+      if(epAtual+1<eps(tocando).length){prog[tocando.id]={e:epAtual+1,t:0,d:1};store.set('prog',prog);return}
+      if(vid.ended){prog[tocando.id]={e:epAtual,t:0,d:1,fim:true};store.set('prog',prog);return}}
+    prog[tocando.id]={e:epAtual,t:vid.currentTime,d:vid.duration};store.set('prog',prog)}
   vid.addEventListener('ended',function(){if(!tocando)return;var n=eps(tocando).length;
-    if(epAtual+1<n){prog[tocando.id]={e:epAtual+1,t:0,d:1};store.set('prog',prog);play(tocando.id,epAtual+1)}
+    if(epAtual+1<n){prog[tocando.id]={e:epAtual+1,t:0,d:1};store.set('prog',prog);
+      // tela cheia ou TV: emenda direto; no player normal: aviso com botão e contagem
+      var cheia=document.fullscreenElement||vid.webkitDisplayingFullscreen||vid.webkitCurrentPlaybackTargetIsWireless||(vid.remote&&vid.remote.state==='connected');
+      if(cheia)play(tocando.id,epAtual+1,true);else mostrarProx(epAtual+1,true)}
     else{prog[tocando.id]={e:epAtual,t:0,d:1,fim:true};store.set('prog',prog);toast('Fim da novelinha ❤️');
       // só DEPOIS que a série acaba: sugere outra que a pessoa ainda não tem (nunca interrompe o vídeo)
       var outra=C.find(function(x){return x.id!==tocando.id&&!liberada(x)});
@@ -429,7 +472,7 @@ window.__app=function(){
   vid.addEventListener('pause',salvar);
   vid.addEventListener('error',function(){if(tocando){vid.style.display='none';$('ply-err').style.display='block'}});
   var ofertouSaida=false;
-  function fecharPly(){var assistiu=tocando&&vid.currentTime>240; salvar();vid.pause();vid.removeAttribute('src');vid.load();tocando=null;$('ply').classList.remove('on');render();if(atual&&$('det').classList.contains('on'))abrirDet(atual.id);
+  function fecharPly(){fecharProx();var assistiu=tocando&&vid.currentTime>240; salvar();vid.pause();vid.removeAttribute('src');vid.load();tocando=null;$('ply').classList.remove('on');render();if(atual&&$('det').classList.contains('on'))abrirDet(atual.id);
     if(assistiu&&!ofertouSaida&&!premium&&trancadas().length){ofertouSaida=true;setTimeout(function(){if(!$('mod').classList.contains('on')&&!$('ply').classList.contains('on')){oferta.onde='saida';oferta()}},600)}}
 
   document.addEventListener('click',function(e){
