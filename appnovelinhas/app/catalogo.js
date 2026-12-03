@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "meu-tutor-meu-alfa-meu-amor-proibido",
+    titulo: "Meu Tutor, Meu Alfa, Meu Amor Proibido",
+    subtitulo: "",
+    generos: ["Romance", "Lobos"],
+    duracao: "58 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Devastada, Nora parte para uma missão mortal e sofre um golpe que a deixa entre a vida e a morte. Diante do risco de perder Nora para sempre, Calvin já não consegue manter a distância que impôs entre os dois. Ele renuncia ao papel de tutor e a reivindica como sua alma gêmea, cedendo ao amor que se proibiu de viver.",
+    capa: "capas/meu-tutor-meu-alfa-meu-amor-proibido.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=lagYk4",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "meu-tutor-meu-alfa-meu-amor-proibido/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "meu-tutor-meu-alfa-meu-amor-proibido/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "meu-tutor-meu-alfa-meu-amor-proibido/ep3.mp4" }
+    ]
+  },
+  {
     id: "me-apaixonei-pelo-mafioso-que-matou-meu-noivo",
     titulo: "Me Apaixonei pelo Mafioso que Matou Meu Noivo",
     subtitulo: "",
