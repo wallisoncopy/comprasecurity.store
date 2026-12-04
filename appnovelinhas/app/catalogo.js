@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "um-contrato-com-meu-doador-bilionario",
+    titulo: "Um Contrato Com Meu Doador Bilionário",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Casamento"],
+    duracao: "1h11",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "O sonho de Clara Monteiro de ser mãe está cada vez mais distante — até que ela conhece Nathan Bueno, um jovem CEO bilionário em meio a uma crise familiar. Um casamento de conveniência pode dar aos dois o que precisam. Mas, quando os sentimentos se tornam reais e o ciúme entra em cena, o acordo fica mais complicado do que eles imaginavam. Será que um pacto feito por desespero pode dar lugar ao amor — e à família que Clara sempre sonhou ter?",
+    capa: "capas/um-contrato-com-meu-doador-bilionario.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=m8921m",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "um-contrato-com-meu-doador-bilionario/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "um-contrato-com-meu-doador-bilionario/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "um-contrato-com-meu-doador-bilionario/ep3.mp4" }
+    ]
+  },
+  {
     id: "meu-tutor-meu-alfa-meu-amor-proibido",
     titulo: "Meu Tutor, Meu Alfa, Meu Amor Proibido",
     subtitulo: "",
