@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "deixado-para-morrer-voltei-com-um-demonio",
+    titulo: "Deixado para Morrer, Voltei com um Demônio",
+    subtitulo: "",
+    generos: ["Romance", "Fantasia", "Vingança"],
+    duracao: "1h32",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Leandro, um prodígio da magia, é traído e jogado no Abismo. Ele faz um pacto com Malaquias, um demônio da calamidade selado, para voltar e se vingar. Desprezado por não ter mana no torneio, ele vence seus inimigos e expõe os traidores. O Inquisidor Lúcio quer a essência demoníaca para transformar Leandro em uma arma. Malaquias se sacrifica para despertar o poder de Leandro. Agora como Arquimago Supremo, Leandro rastreia a alma de Malaquias no Abismo e parte para resgatá-lo.",
+    capa: "capas/deixado-para-morrer-voltei-com-um-demonio.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=fB9MZD",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "deixado-para-morrer-voltei-com-um-demonio/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "deixado-para-morrer-voltei-com-um-demonio/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "deixado-para-morrer-voltei-com-um-demonio/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "deixado-para-morrer-voltei-com-um-demonio/ep4.mp4" }
+    ]
+  },
+  {
     id: "um-contrato-com-meu-doador-bilionario",
     titulo: "Um Contrato Com Meu Doador Bilionário",
     subtitulo: "",
