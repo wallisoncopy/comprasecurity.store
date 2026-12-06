@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "dei-a-luz-seis-dragaozinhos-e-virei-rainha",
+    titulo: "Dei à Luz Seis Dragãozinhos e Virei Rainha",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Fantasia", "Realeza"],
+    duracao: "1h39",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Traída pela meia-irmã e pelo noivo, a fada mestiça Lois foge de uma armadilha mortal e passa uma noite mágica com Soren, o frio Rei Dragão. Anos depois, ela é uma serva que cria em segredo os seis filhos dragão dessa noite. Até que seu filho mais ousado procura o “papai”. Agora, o rei quer seus herdeiros, a irmã serpente quer matá-la, e Lois deve escolher: confiar em Soren pode custar seus filhos… ou despertar o pode",
+    capa: "capas/dei-a-luz-seis-dragaozinhos-e-virei-rainha.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=rKjWTE",
+    episodios: [
+      { titulo: "Parte 1", duracao: "24 min", video: "dei-a-luz-seis-dragaozinhos-e-virei-rainha/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "24 min", video: "dei-a-luz-seis-dragaozinhos-e-virei-rainha/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "24 min", video: "dei-a-luz-seis-dragaozinhos-e-virei-rainha/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "24 min", video: "dei-a-luz-seis-dragaozinhos-e-virei-rainha/ep4.mp4" }
+    ]
+  },
+  {
     id: "deixado-para-morrer-voltei-com-um-demonio",
     titulo: "Deixado para Morrer, Voltei com um Demônio",
     subtitulo: "",
