@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-noiva-inesperada-do-chefao-da-mafia",
+    titulo: "A Noiva Inesperada do Chefão da Máfia",
+    subtitulo: "",
+    generos: ["Romance", "Máfia", "Casamento"],
+    duracao: "1h21",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Após resgatar uma garotinha de uma guerra entre gangues, a garçonete Maya acaba sendo arrastada para o mundo perigoso de Damon Vale — um chefe da máfia em Nova York e irmão daquela garotinha. Com gangues rivais na sua cola, Damon propõe um acordo: um casamento de conveniência de 30 dias em troca de proteção. Quanto mais eles fingem, mais difícil fica lembrar o que é real. Será que Maya conseguirá derreter o coração de um homem temido por todos?",
+    capa: "capas/a-noiva-inesperada-do-chefao-da-mafia.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=mYDGUS",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "a-noiva-inesperada-do-chefao-da-mafia/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "a-noiva-inesperada-do-chefao-da-mafia/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "a-noiva-inesperada-do-chefao-da-mafia/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "a-noiva-inesperada-do-chefao-da-mafia/ep4.mp4" }
+    ]
+  },
+  {
     id: "dei-a-luz-seis-dragaozinhos-e-virei-rainha",
     titulo: "Dei à Luz Seis Dragãozinhos e Virei Rainha",
     subtitulo: "",
