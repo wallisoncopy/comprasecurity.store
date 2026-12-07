@@ -22,6 +22,22 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "grande-erro-torturando-o-bilionario-oculto",
+    titulo: "Grande Erro: Torturando o Bilionário Oculto",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Vingança", "Casamento"],
+    duracao: "49 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Disfarçado com uma jaqueta surrada, o misterioso bilionário negro do país entra em seu próprio banco para sacar um presente ao futuro genro. Uma atendente branca, o pai dela, gerente do banco, e um noivo interesseiro o humilham por ser negro, espancam-no e quase o atiram num tanque de polvos-de-anéis-azuis venenosos. Sem saber que torturam o verdadeiro presidente, eles se desmascaram diante das câmeras na gala de sucessão do grupo.",
+    capa: "capas/grande-erro-torturando-o-bilionario-oculto.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=lFZ1EO",
+    episodios: [
+      { titulo: "Parte 1", duracao: "24 min", video: "grande-erro-torturando-o-bilionario-oculto/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "24 min", video: "grande-erro-torturando-o-bilionario-oculto/ep2.mp4" }
+    ]
+  },
+  {
     id: "a-noiva-inesperada-do-chefao-da-mafia",
     titulo: "A Noiva Inesperada do Chefão da Máfia",
     subtitulo: "",
