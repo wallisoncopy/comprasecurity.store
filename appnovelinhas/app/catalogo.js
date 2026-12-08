@@ -22,6 +22,22 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "todos-riram-quando-eu-cai",
+    titulo: "Todos Riram Quando Eu Caí",
+    subtitulo: "",
+    generos: ["Romance"],
+    duracao: "32 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "June tem pavor de altura. Numa brincadeira de aniversário, seu irmão, namorado e melhor amiga a empurram de um helicóptero. Seu paraquedas é de confete, e o reserva está vazio. Depois de morrer, ela vê os quatro se destruírem.",
+    capa: "capas/todos-riram-quando-eu-cai.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=1wD4Iu",
+    episodios: [
+      { titulo: "Parte 1", duracao: "16 min", video: "todos-riram-quando-eu-cai/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "16 min", video: "todos-riram-quando-eu-cai/ep2.mp4" }
+    ]
+  },
+  {
     id: "campeao-de-boxe-infiltrado-o-novo-dono-da-mafia",
     titulo: "Campeão de Boxe Infiltrado: O Novo Dono da Máfia",
     subtitulo: "",
