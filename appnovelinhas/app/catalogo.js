@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "campeao-de-boxe-infiltrado-o-novo-dono-da-mafia",
+    titulo: "Campeão de Boxe Infiltrado: O Novo Dono da Máfia",
+    subtitulo: "",
+    generos: ["Romance", "Máfia"],
+    duracao: "1h19",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Em 1931, a Aliança da Coroa domina Blackwater durante a Lei Seca. Para derrubá-la, a FEA obriga Jack Carter, boxeador clandestino, a se passar por Ian, seu sósia e chefe da Quinta Divisão. Confiante e implacável, Jack acaba com a fama de “banana” de Ian e conquista seus homens. Desconfiada, Claire, esposa de Ian, tenta seduzi-lo para desmascará-lo, mas ele mantém o disfarce. Com força e carisma, Jack ganha poder e se",
+    capa: "capas/campeao-de-boxe-infiltrado-o-novo-dono-da-mafia.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=161JHw",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "campeao-de-boxe-infiltrado-o-novo-dono-da-mafia/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "campeao-de-boxe-infiltrado-o-novo-dono-da-mafia/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "campeao-de-boxe-infiltrado-o-novo-dono-da-mafia/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "19 min", video: "campeao-de-boxe-infiltrado-o-novo-dono-da-mafia/ep4.mp4" }
+    ]
+  },
+  {
     id: "grande-erro-torturando-o-bilionario-oculto",
     titulo: "Grande Erro: Torturando o Bilionário Oculto",
     subtitulo: "",
