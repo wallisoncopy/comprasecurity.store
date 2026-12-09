@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-garoto-dela",
+    titulo: "O Garoto Dela",
+    subtitulo: "",
+    generos: ["Romance"],
+    duracao: "1h02",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Sara, uma mulher casada na casa dos 30 anos, vai a uma cidade litorânea para cuidar de sua melhor amiga, Helena, após uma cirurgia. No ônibus, ela conhece Caio, o filho de 18 anos de Helena. O que começa com um contato físico acidental acaba se transformando em um caso proibido, bem debaixo do nariz de Helena — até que a verdade não pode mais ser escondida.",
+    capa: "capas/o-garoto-dela.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=lGX5YQ",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "o-garoto-dela/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "o-garoto-dela/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "o-garoto-dela/ep3.mp4" }
+    ]
+  },
+  {
     id: "meu-funeral-foi-o-fim-da-minha-familia",
     titulo: "Meu Funeral Foi o Fim da Minha Família",
     subtitulo: "",
