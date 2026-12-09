@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "meu-funeral-foi-o-fim-da-minha-familia",
+    titulo: "Meu Funeral Foi o Fim da Minha Família",
+    subtitulo: "",
+    generos: ["Romance", "Vingança", "Casamento"],
+    duracao: "1h31",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "A talentosa pintora Madison perde o amor da família, o noivo e até sua arte para a irmã adotiva. Abandonada pelo próprio noivo dentro de um carro em chamas, ela morre. Do além, assiste à verdade vir à tona e vê a família que a traiu se destruir por dentro.",
+    capa: "capas/meu-funeral-foi-o-fim-da-minha-familia.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=ozCE7R",
+    episodios: [
+      { titulo: "Parte 1", duracao: "22 min", video: "meu-funeral-foi-o-fim-da-minha-familia/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "22 min", video: "meu-funeral-foi-o-fim-da-minha-familia/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "22 min", video: "meu-funeral-foi-o-fim-da-minha-familia/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "22 min", video: "meu-funeral-foi-o-fim-da-minha-familia/ep4.mp4" }
+    ]
+  },
+  {
     id: "todos-riram-quando-eu-cai",
     titulo: "Todos Riram Quando Eu Caí",
     subtitulo: "",
