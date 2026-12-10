@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "sai-da-minha-bugatti",
+    titulo: "Sai da Minha Bugatti",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário"],
+    duracao: "59 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Disfarçado de funcionário comum, o bilionário fundador Eduardo Carvalho empresta seu Bugatti à arrogante gerente Isabela. Depois que ela e a família dela roubam, zombam e tentam demiti-lo, Eduardo revela sua identidade na sala de reuniões e faz com que respondam por cada atitude cruel.",
+    capa: "capas/sai-da-minha-bugatti.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=uUjlFr",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "sai-da-minha-bugatti/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "sai-da-minha-bugatti/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "sai-da-minha-bugatti/ep3.mp4" }
+    ]
+  },
+  {
     id: "o-garoto-dela",
     titulo: "O Garoto Dela",
     subtitulo: "",
