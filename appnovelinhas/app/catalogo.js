@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-noiva-humana-do-rei-alienigena",
+    titulo: "A Noiva Humana do Rei Alienígena",
+    subtitulo: "",
+    generos: ["Romance"],
+    duracao: "53 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Quando uma jovem comum é arrancada de seu mundo e levada para uma corte sombria sob a luz de uma lua cheia, ela descobre que seu destino está atrelado ao de um rei vindo das estrelas. Cercada por guerreiros leais e por intrigas que ameaçam sua família, a protagonista precisa decidir em quem confiar, enquanto o coração insiste em desafiar a razão. Entre juramentos antigos, batalhas silenciosas e olhares carregados de promessas, o amor nascido entre dois mundos se torna a força capaz de reescrever o próprio destino.",
+    capa: "capas/a-noiva-humana-do-rei-alienigena.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=9cc3pW",
+    episodios: [
+      { titulo: "Parte 1", duracao: "17 min", video: "a-noiva-humana-do-rei-alienigena/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "17 min", video: "a-noiva-humana-do-rei-alienigena/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "17 min", video: "a-noiva-humana-do-rei-alienigena/ep3.mp4" }
+    ]
+  },
+  {
     id: "problema-em-dobro-pra-mamae-e-papai",
     titulo: "Problema em Dobro pra Mamãe e Papai",
     subtitulo: "",
