@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "mamae-o-papai-sem-lobo-e-o-verdadeiro-rei",
+    titulo: "Mamãe, o Papai Sem-lobo é o Verdadeiro Rei",
+    subtitulo: "",
+    generos: ["Romance", "Lobos", "Bilionário", "Realeza"],
+    duracao: "1h39",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "O Rei Lobo desapareceu há sete anos, deixando seu trono vazio. Agora, vivendo sob o nome Lucan, ele vaga pelo Norte como um pai solteiro com sua filha de sete anos, desprezado por todos os lobos por parecer um Sem-lobo. Mas, quando sua filha declara: 'Eu quero uma mamãe', Lucan entra na arena e conquista a mão de Selene, herdeira de Frost Valley — tornando-se instantaneamente o motivo de chacota de todo o clã dela. P",
+    capa: "capas/mamae-o-papai-sem-lobo-e-o-verdadeiro-rei.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=KqzP4P",
+    episodios: [
+      { titulo: "Parte 1", duracao: "25 min", video: "mamae-o-papai-sem-lobo-e-o-verdadeiro-rei/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "25 min", video: "mamae-o-papai-sem-lobo-e-o-verdadeiro-rei/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "24 min", video: "mamae-o-papai-sem-lobo-e-o-verdadeiro-rei/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "24 min", video: "mamae-o-papai-sem-lobo-e-o-verdadeiro-rei/ep4.mp4" }
+    ]
+  },
+  {
     id: "o-arrependimento-final-dos-trigemeos",
     titulo: "O Arrependimento Final dos Trigêmeos",
     subtitulo: "",
