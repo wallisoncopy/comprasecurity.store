@@ -22,6 +22,25 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "problema-em-dobro-pra-mamae-e-papai",
+    titulo: "Problema em Dobro pra Mamãe e Papai",
+    subtitulo: "",
+    generos: ["Romance", "Fantasia", "Realeza", "Casamento"],
+    duracao: "1h50",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Para fugir de um casamento forçado, Vienna teve uma filha com um escravo e fugiu. Anos depois, ela volta para salvar a filha doente, mas acaba presa nas garras do impiedoso Rei Dragão. O que ela não sabe é que o tirano assustador é exatamente o escravo que ela deixou para trás.",
+    capa: "capas/problema-em-dobro-pra-mamae-e-papai.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=uCrzOe",
+    episodios: [
+      { titulo: "Parte 1", duracao: "22 min", video: "problema-em-dobro-pra-mamae-e-papai/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "22 min", video: "problema-em-dobro-pra-mamae-e-papai/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "22 min", video: "problema-em-dobro-pra-mamae-e-papai/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "22 min", video: "problema-em-dobro-pra-mamae-e-papai/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "22 min", video: "problema-em-dobro-pra-mamae-e-papai/ep5.mp4" }
+    ]
+  },
+  {
     id: "sai-da-minha-bugatti",
     titulo: "Sai da Minha Bugatti",
     subtitulo: "",
