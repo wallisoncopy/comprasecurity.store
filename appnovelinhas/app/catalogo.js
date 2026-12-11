@@ -22,6 +22,25 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-arrependimento-final-dos-trigemeos",
+    titulo: "O Arrependimento Final dos Trigêmeos",
+    subtitulo: "",
+    generos: ["Romance", "Fantasia", "Vingança"],
+    duracao: "1h43",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Elisa, uma garota meio humana e meio vampira, acredita que os trigêmeos Lockhart são os únicos em quem pode realmente confiar. Ela deseja se tornar humana por eles e passar a eternidade com um deles. Mas tudo muda quando Amber, a filha da empregada, surge. Repetidas vezes, Elisa é abandonada, humilhada e tem sua dignidade roubada. Tudo por Amber. Finalmente, ela decide aceitar seu destino: deixa a escola diurna, tran",
+    capa: "capas/o-arrependimento-final-dos-trigemeos.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=8Y6RcN",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "o-arrependimento-final-dos-trigemeos/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "o-arrependimento-final-dos-trigemeos/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "o-arrependimento-final-dos-trigemeos/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "o-arrependimento-final-dos-trigemeos/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "20 min", video: "o-arrependimento-final-dos-trigemeos/ep5.mp4" }
+    ]
+  },
+  {
     id: "a-noiva-humana-do-rei-alienigena",
     titulo: "A Noiva Humana do Rei Alienígena",
     subtitulo: "",
