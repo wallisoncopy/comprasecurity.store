@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "traida-pelo-noivo-ela-expoe-os-dois",
+    titulo: "Traída pelo Noivo Ela Expõe os Dois",
+    subtitulo: "",
+    generos: ["Romance", "Vingança", "Casamento"],
+    duracao: "1h34",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Na véspera do casamento, Ethan afasta Claire num show para beijar sua melhor amiga, Riley. Após 7 anos, devastada, Claire cancela o casamento, rasga o formulário de casamento e invade a cerimônia de vestido preto, expondo os dois no telão. Arrependido, Ethan implora por outra chance, mas Claire rasga a foto dos dois e vai embora.",
+    capa: "capas/traida-pelo-noivo-ela-expoe-os-dois.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=W6vvRg",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "traida-pelo-noivo-ela-expoe-os-dois/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "traida-pelo-noivo-ela-expoe-os-dois/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "traida-pelo-noivo-ela-expoe-os-dois/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "traida-pelo-noivo-ela-expoe-os-dois/ep4.mp4" }
+    ]
+  },
+  {
     id: "mamae-o-papai-sem-lobo-e-o-verdadeiro-rei",
     titulo: "Mamãe, o Papai Sem-lobo é o Verdadeiro Rei",
     subtitulo: "",
