@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "casei-com-o-rival-mafioso-do-meu-ex",
+    titulo: "Casei com o Rival Mafioso do Meu Ex",
+    subtitulo: "",
+    generos: ["Romance", "Máfia", "Vingança", "Casamento"],
+    duracao: "1h24",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Nascida em uma família rica, ela perde tudo depois de ser traída pelo noivo e pela irmã postiça Decidida a recomeçar, casa-se com um temido chefão da máfia que usa cadeira de rodas e é rival do ex O acordo se transforma em paixão. Com um protetor ao seu lado, ela recupera tudo o que roubaram dela",
+    capa: "capas/casei-com-o-rival-mafioso-do-meu-ex.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=49vdrc",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "casei-com-o-rival-mafioso-do-meu-ex/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "casei-com-o-rival-mafioso-do-meu-ex/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "casei-com-o-rival-mafioso-do-meu-ex/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "21 min", video: "casei-com-o-rival-mafioso-do-meu-ex/ep4.mp4" }
+    ]
+  },
+  {
     id: "minha-ex-mulher-e-uma-bilionaria-secreta",
     titulo: "Minha Ex-Mulher é uma Bilionária Secreta",
     subtitulo: "",
