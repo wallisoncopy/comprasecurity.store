@@ -22,6 +22,25 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "apos-as-provacoes-crueis-do-alfa",
+    titulo: "Após as Provações Cruéis do Alfa",
+    subtitulo: "",
+    generos: ["Romance", "Lobos", "Vingança"],
+    duracao: "2h02",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Violet dedicou dezessete anos de sua vida ao seu companheiro destinado, Kaden Cross. Ela cresceu ao seu lado, dedicando-lhe tudo. Mas quando toda a matilha se volta contra ela por ser um fardo sem lobo, é Kaden quem lidera o ataque, maltratando Violet junto com a meia-irmã dela. Humilhada, devastada e traída, Violet abre os olhos e toma uma decisão. Ela rompe o laço de companheiro deles e deixa esse lugar monstruoso",
+    capa: "capas/apos-as-provacoes-crueis-do-alfa.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=ipS9wX",
+    episodios: [
+      { titulo: "Parte 1", duracao: "24 min", video: "apos-as-provacoes-crueis-do-alfa/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "24 min", video: "apos-as-provacoes-crueis-do-alfa/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "24 min", video: "apos-as-provacoes-crueis-do-alfa/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "24 min", video: "apos-as-provacoes-crueis-do-alfa/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "24 min", video: "apos-as-provacoes-crueis-do-alfa/ep5.mp4" }
+    ]
+  },
+  {
     id: "traida-pelo-noivo-ela-expoe-os-dois",
     titulo: "Traída pelo Noivo Ela Expõe os Dois",
     subtitulo: "",
