@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "minha-ex-mulher-e-uma-bilionaria-secreta",
+    titulo: "Minha Ex-Mulher é uma Bilionária Secreta",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário"],
+    duracao: "56 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Minha Ex-Mulher é uma Bilionária Secreta",
+    capa: "capas/minha-ex-mulher-e-uma-bilionaria-secreta.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=VTtVtv",
+    episodios: [
+      { titulo: "Parte 1", duracao: "18 min", video: "minha-ex-mulher-e-uma-bilionaria-secreta/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "18 min", video: "minha-ex-mulher-e-uma-bilionaria-secreta/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "18 min", video: "minha-ex-mulher-e-uma-bilionaria-secreta/ep3.mp4" }
+    ]
+  },
+  {
     id: "apos-as-provacoes-crueis-do-alfa",
     titulo: "Após as Provações Cruéis do Alfa",
     subtitulo: "",
