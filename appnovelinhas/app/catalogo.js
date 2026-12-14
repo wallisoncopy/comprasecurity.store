@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "minha-chama-vai-te-destruir",
+    titulo: "Minha Chama Vai Te Destruir",
+    subtitulo: "",
+    generos: ["Romance", "Realeza", "Vingança"],
+    duracao: "1h09",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Invisível e amaldiçoada por um século, Sera, a Rainha das Chamas, é libertada pelo sangue do coração de uma rainha moribunda. Assumindo sua aparência, protege os filhos da rainha morta, aprende a ser mãe e jura se vingar e fazer o rei sentir o amor que perdeu.",
+    capa: "capas/minha-chama-vai-te-destruir.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=mdoUES",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "minha-chama-vai-te-destruir/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "minha-chama-vai-te-destruir/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "minha-chama-vai-te-destruir/ep3.mp4" }
+    ]
+  },
+  {
     id: "amor-alem-das-cicatrizes",
     titulo: "Amor Além das Cicatrizes",
     subtitulo: "",
