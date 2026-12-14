@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "amor-alem-das-cicatrizes",
+    titulo: "Amor Além das Cicatrizes",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário"],
+    duracao: "1h16",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Há 15 anos, James, um capitão de hóquei, abriu mão do futuro e partiu o coração da amada para criar a filha da irmã falecida. Hoje, sua ex é CEO e ele trabalha sob suas ordens. Mesmo sofrendo com a crueldade dela, ele arrisca a vida para protegê-la. O destino ainda guarda uma reviravolta.",
+    capa: "capas/amor-alem-das-cicatrizes.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=JkA4yw",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "amor-alem-das-cicatrizes/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "amor-alem-das-cicatrizes/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "amor-alem-das-cicatrizes/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "19 min", video: "amor-alem-das-cicatrizes/ep4.mp4" }
+    ]
+  },
+  {
     id: "casei-com-o-rival-mafioso-do-meu-ex",
     titulo: "Casei com o Rival Mafioso do Meu Ex",
     subtitulo: "",
