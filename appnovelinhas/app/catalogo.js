@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "ajoelhem-se-o-tratador-de-burros-e-o-rei-dragao",
+    titulo: "Ajoelhem-se! O Tratador de Burros é o Rei Dragão",
+    subtitulo: "",
+    generos: ["Romance", "Fantasia", "Realeza", "Vingança"],
+    duracao: "1h25",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Há sete anos, Lucian , o Último Rei Dragão, deixou o trono em segredo. Agora, tratador de burros, é humilhado e abandonado por Seraphina, a noiva que ele elevou a futura chanceler. Só Elara Frostvale, Duquesa do Norte, aceita se casar com ele quando todos o consideram um homem sem nada. Quando os nobres desprezam o casal, Peanut, sua jumenta, revela sua verdadeira forma: um poderoso dragão. Lucian então reconquista o Trono do Dragão Primordial e coroa Elara como sua rainha.",
+    capa: "capas/ajoelhem-se-o-tratador-de-burros-e-o-rei-dragao.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=5OidTM",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "ajoelhem-se-o-tratador-de-burros-e-o-rei-dragao/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "ajoelhem-se-o-tratador-de-burros-e-o-rei-dragao/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "ajoelhem-se-o-tratador-de-burros-e-o-rei-dragao/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "21 min", video: "ajoelhem-se-o-tratador-de-burros-e-o-rei-dragao/ep4.mp4" }
+    ]
+  },
+  {
     id: "o-milionario-virou-meu-papai",
     titulo: "O Milionário Virou Meu Papai",
     subtitulo: "",
