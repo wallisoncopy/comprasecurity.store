@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-milionario-virou-meu-papai",
+    titulo: "O Milionário Virou Meu Papai",
+    subtitulo: "",
+    generos: ["Romance"],
+    duracao: "51 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Sozinha sob a chuva, Daisy, de três anos e meio, carrega as cinzas da mãe e encontra Henry, um milionário de coração frio. Abandonada pelo pai biológico e pelo tio, ela é levada à mansão Howard. Com o amor da avó e de dois tios, Daisy supera as feridas, enfrenta parentes gananciosos e é adotada por Henry, enfim encontrando um lar de verdade.",
+    capa: "capas/o-milionario-virou-meu-papai.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=0P4HEX",
+    episodios: [
+      { titulo: "Parte 1", duracao: "17 min", video: "o-milionario-virou-meu-papai/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "17 min", video: "o-milionario-virou-meu-papai/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "17 min", video: "o-milionario-virou-meu-papai/ep3.mp4" }
+    ]
+  },
+  {
     id: "minha-chama-vai-te-destruir",
     titulo: "Minha Chama Vai Te Destruir",
     subtitulo: "",
