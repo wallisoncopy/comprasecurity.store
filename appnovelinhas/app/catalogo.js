@@ -22,6 +22,26 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "meu-pai-e-cavaleiro-e-rei",
+    titulo: "Meu Pai É Cavaleiro e Rei",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Fantasia", "Realeza"],
+    duracao: "2h09",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Um cavaleiro dragão que perdeu tudo agora trabalha numa mina Lá, ele reencontra a princesa com quem passou uma noite seis anos antes e conhece a filha dos dois. A família real conspira para separá-los Quando sua própria identidade real é revelada, o herdeiro da Federação decide enfrentar as intrigas e lutar para recuperar a família ao seu lado",
+    capa: "capas/meu-pai-e-cavaleiro-e-rei.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=RPQH2N",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "meu-pai-e-cavaleiro-e-rei/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "meu-pai-e-cavaleiro-e-rei/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "meu-pai-e-cavaleiro-e-rei/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "21 min", video: "meu-pai-e-cavaleiro-e-rei/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "21 min", video: "meu-pai-e-cavaleiro-e-rei/ep5.mp4" },
+      { titulo: "Parte 6", duracao: "21 min", video: "meu-pai-e-cavaleiro-e-rei/ep6.mp4" }
+    ]
+  },
+  {
     id: "a-herdeira-que-subestimaram",
     titulo: "A Herdeira Que Subestimaram",
     subtitulo: "",
