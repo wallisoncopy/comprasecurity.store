@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-herdeira-que-subestimaram",
+    titulo: "A Herdeira Que Subestimaram",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário"],
+    duracao: "1h13",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Separada da família na infância, Clara Albuquerque foi treinada secretamente para se tornar uma especialista em cibersegurança. Aos 23 anos, reencontrou os Albuquerque, mas fingiu ser uma viciada em jogos. Desprezada pela família, surpreendeu a todos ao se casar com Henrique Vasconcelos. Enquanto isso, a falsa herdeira Vitória se aliou aos rivais dos Vasconcelos para roubar seus segredos. Mas Clara estava pronta para",
+    capa: "capas/a-herdeira-que-subestimaram.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=yxTLxW",
+    episodios: [
+      { titulo: "Parte 1", duracao: "24 min", video: "a-herdeira-que-subestimaram/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "24 min", video: "a-herdeira-que-subestimaram/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "24 min", video: "a-herdeira-que-subestimaram/ep3.mp4" }
+    ]
+  },
+  {
     id: "meus-maridos-querem-me-dar-filhos",
     titulo: "Meus Maridos Querem Me Dar Filhos",
     subtitulo: "",
