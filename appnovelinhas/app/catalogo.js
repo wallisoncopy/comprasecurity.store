@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "meus-maridos-querem-me-dar-filhos",
+    titulo: "Meus Maridos Querem Me Dar Filhos",
+    subtitulo: "",
+    generos: ["Romance", "Realeza", "Casamento"],
+    duracao: "1h11",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Scarlett, uma jovem de Los Angeles, cai no corredor da escola em 2026 e desperta em outro mundo. Lá, ela se casa com quatro príncipes que disputam a chance de ter um filho com ela.",
+    capa: "capas/meus-maridos-querem-me-dar-filhos.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=6lwsMv",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "meus-maridos-querem-me-dar-filhos/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "meus-maridos-querem-me-dar-filhos/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "meus-maridos-querem-me-dar-filhos/ep3.mp4" }
+    ]
+  },
+  {
     id: "ajoelhem-se-o-tratador-de-burros-e-o-rei-dragao",
     titulo: "Ajoelhem-se! O Tratador de Burros é o Rei Dragão",
     subtitulo: "",
