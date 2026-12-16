@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-rei-das-pistas-encontrou-a-mulher-certa",
+    titulo: "O Rei das Pistas Encontrou a Mulher Certa",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Realeza", "Casamento"],
+    duracao: "1h32",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Para fugir de uma união forçada, me caso por impulso com um mecânico rejeitado pela ex Descubro depois que meu marido é uma lenda secreta das pistas e herdeiro de uma enorme fortuna; a união inesperada revela outra identidade Quando a ex pede para voltar, ele segura minha mão e escolhe continuar ao meu lado",
+    capa: "capas/o-rei-das-pistas-encontrou-a-mulher-certa.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=wESixQ",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "o-rei-das-pistas-encontrou-a-mulher-certa/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "o-rei-das-pistas-encontrou-a-mulher-certa/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "o-rei-das-pistas-encontrou-a-mulher-certa/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "o-rei-das-pistas-encontrou-a-mulher-certa/ep4.mp4" }
+    ]
+  },
+  {
     id: "meu-pai-e-cavaleiro-e-rei",
     titulo: "Meu Pai É Cavaleiro e Rei",
     subtitulo: "",
