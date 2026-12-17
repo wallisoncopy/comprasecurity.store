@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "roubou-meu-design-cavou-a-propria-cova",
+    titulo: "Roubou Meu Design, Cavou a Própria Cova",
+    subtitulo: "",
+    generos: ["Romance", "Vingança", "Casamento"],
+    duracao: "1h08",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Traída e assassinada com o filho pela própria família, que preferiu a filha adotiva Vivian, Clara renasce pouco antes da final de alta-costura. Ao descobrir que Vivian lê mentes para roubar seus designs, Clara vira o jogo e planta pensamentos falsos na mente dela. Expõe a armação, vence o concurso, abandona o marido infiel, Julian, e parte para Paris com o filho.",
+    capa: "capas/roubou-meu-design-cavou-a-propria-cova.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=zt1idw",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "roubou-meu-design-cavou-a-propria-cova/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "roubou-meu-design-cavou-a-propria-cova/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "22 min", video: "roubou-meu-design-cavou-a-propria-cova/ep3.mp4" }
+    ]
+  },
+  {
     id: "o-rei-das-pistas-encontrou-a-mulher-certa",
     titulo: "O Rei das Pistas Encontrou a Mulher Certa",
     subtitulo: "",
