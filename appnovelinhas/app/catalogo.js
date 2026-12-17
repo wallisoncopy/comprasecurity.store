@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-piloto-que-virou-monstro",
+    titulo: "O Piloto que Virou Monstro",
+    subtitulo: "",
+    generos: ["Romance", "Vingança"],
+    duracao: "1h25",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Em um mundo onde todos sonham em se tornar pilotos de Mecha, o genial Clark Mason é declarado inapto pelo Núcleo de IA e vira motivo de piada. Humilhado por todos, ele vê seu destino mudar radicalmente quando um acidente revela a verdade oculta: ele é capaz de se transformar em um Kaiju.",
+    capa: "capas/o-piloto-que-virou-monstro.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=32Z8CH",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "o-piloto-que-virou-monstro/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "o-piloto-que-virou-monstro/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "o-piloto-que-virou-monstro/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "21 min", video: "o-piloto-que-virou-monstro/ep4.mp4" }
+    ]
+  },
+  {
     id: "me-deram-cinzas-despertei-um-dragao",
     titulo: "Me Deram Cinzas, Despertei um Dragão",
     subtitulo: "",
