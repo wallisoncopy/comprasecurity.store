@@ -93,7 +93,7 @@
   .ep .pl{margin-left:auto;width:36px;height:36px;border-radius:50%;background:#fff;color:#111;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 
   /* player */
-  .partes{position:absolute;top:calc(12px + env(safe-area-inset-top));left:60px;right:12px;z-index:3;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
+  .partes{position:absolute;top:calc(12px + env(safe-area-inset-top));left:60px;right:84px;z-index:3;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none}
   .partes::-webkit-scrollbar{display:none}
   .partes button{flex-shrink:0;height:38px;padding:0 14px;border-radius:19px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:14px;font-weight:700}
   .partes button.on{background:var(--gold);border-color:var(--gold);color:#111}
@@ -108,6 +108,13 @@
   .ply.on{display:flex}
   .ply video{width:100%;height:100%;max-width:520px;object-fit:contain;background:#000}
   .ply .back{background:rgba(0,0,0,.6)}
+  /* velocidade estilo Netflix (17/12) */
+  .vel-b{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;z-index:4;height:38px;min-width:64px;padding:0 12px;border-radius:19px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:14px;font-weight:800}
+  .vel-m{position:absolute;top:calc(58px + env(safe-area-inset-top));right:12px;z-index:5;display:none;flex-direction:column;background:rgba(20,20,28,.96);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:6px;min-width:150px}
+  .vel-m.on{display:flex}
+  .vel-m p{font-size:12px;color:#9a9ab0;padding:6px 10px 4px;margin:0}
+  .vel-m button{background:none;border:0;color:#fff;font-size:15px;font-weight:700;text-align:left;padding:10px 12px;border-radius:10px}
+  .vel-m button.on{background:var(--gold);color:#111}
   .ply-err{position:absolute;color:var(--mut);font-size:14px;text-align:center;padding:30px;display:none}
 
   /* modal premium */
@@ -182,6 +189,8 @@
   <!-- x-webkit-airplay: botão AirPlay no iPhone; Chrome/Android mostra "Transmitir" nos controles nativos -->
   <video id="vid" controls playsinline preload="metadata" x-webkit-airplay="allow"></video>
   <div class="partes" id="partes"></div>
+  <button class="vel-b" id="vel-b" aria-label="Velocidade do vídeo">⚡ 1x</button>
+  <div class="vel-m" id="vel-m"><p>Velocidade</p></div>
   <div class="prox" id="prox"><img id="prox-c" alt=""><p id="prox-p"></p><h3 id="prox-h"></h3><button class="ir" id="prox-b"></button><small id="prox-s"></small></div>
   <p class="ply-err" id="ply-err">Não foi possível carregar este episódio agora. Verifique sua internet e tente de novo 🙏</p>
 </div>
@@ -433,6 +442,19 @@ window.__app=function(){
     if(auto) proxT=setInterval(function(){n--;if(n>0){$('prox-s').textContent='Começa sozinha em '+n+'…';return}fecharProx();play(id,e,true)},1000);
   }
   $('partes').addEventListener('click',function(x){var b=x.target.closest('[data-parte]');if(b&&tocando&&(+b.dataset.parte!==epAtual||$('prox').classList.contains('on')))play(tocando.id,b.dataset.parte)});
+  // velocidade (0.5x a 2x), lembrada no aparelho e mantida ao trocar de parte
+  var VELS=[0.5,0.75,1,1.25,1.5,2], vel=+store.get('vel',1)||1;
+  function rotV(v){return (v+'').replace('.',',')+'x'}
+  function aplicarVel(){try{vid.defaultPlaybackRate=vel;vid.playbackRate=vel}catch(x){}
+    $('vel-b').textContent='⚡ '+rotV(vel);
+    [].forEach.call($('vel-m').querySelectorAll('button'),function(b){b.classList.toggle('on',+b.dataset.v===vel)})}
+  $('vel-m').insertAdjacentHTML('beforeend',VELS.map(function(v){return '<button data-v="'+v+'">'+(v===1?'1x (normal)':rotV(v))+'</button>'}).join(''));
+  $('vel-b').addEventListener('click',function(x){x.stopPropagation();$('vel-m').classList.toggle('on')});
+  $('vel-m').addEventListener('click',function(x){var b=x.target.closest('[data-v]');if(!b)return;x.stopPropagation();vel=+b.dataset.v;store.set('vel',vel);aplicarVel();$('vel-m').classList.remove('on')});
+  $('ply').addEventListener('click',function(x){if(!x.target.closest('#vel-m,#vel-b'))$('vel-m').classList.remove('on')});
+  vid.addEventListener('loadedmetadata',aplicarVel);
+  vid.addEventListener('play',function(){if(vid.playbackRate!==vel)aplicarVel()});
+  aplicarVel();
   function play(id,e,auto){
     var s=C.find(function(x){return x.id===id}); if(!s) return;
     // ainda não entrou: primeiro o LOGIN (quem comprou não pode achar que "não liberou"); oferta fica como opção
