@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "me-deram-cinzas-despertei-um-dragao",
+    titulo: "Me Deram Cinzas, Despertei um Dragão",
+    subtitulo: "",
+    generos: ["Romance", "Fantasia", "Vingança"],
+    duracao: "1h27",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Em 3085, a humanidade vive sob a ameaça de feras monstruosas e deposita suas esperanças no Escolhido. Mas escolheram o garoto errado! Humilhado na academia, Leonardo esconde um poder imenso: um Dragão Carmesim de classe SSS. Quando as feras invadem a cidade, ele precisa revelar seu verdadeiro poder para salvar a todos.",
+    capa: "capas/me-deram-cinzas-despertei-um-dragao.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=vzjT9C",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "me-deram-cinzas-despertei-um-dragao/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "me-deram-cinzas-despertei-um-dragao/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "me-deram-cinzas-despertei-um-dragao/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "21 min", video: "me-deram-cinzas-despertei-um-dragao/ep4.mp4" }
+    ]
+  },
+  {
     id: "roubou-meu-design-cavou-a-propria-cova",
     titulo: "Roubou Meu Design, Cavou a Própria Cova",
     subtitulo: "",
