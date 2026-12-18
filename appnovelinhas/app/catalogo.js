@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "o-amor-e-um-jogo-perigoso",
+    titulo: "O Amor é um Jogo Perigoso",
+    subtitulo: "",
+    generos: ["Romance", "Casamento"],
+    duracao: "1h10",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Olívia é levada pelo marido, Rafael, a um retiro de troca de casais, onde acaba formando par com Caio, marido de sua melhor amiga, Milena. Magnético, enigmático e implacável, Caio é bem diferente do marido sem graça e noção que Milena descrevia. Enquanto ele e Rafael disputam Olívia e o ciúme de Milena racha sua fachada perfeita, Olívia precisa descobrir a verdade por trás do retiro antes que seja tarde demais.",
+    capa: "capas/o-amor-e-um-jogo-perigoso.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=Ze48PK",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "o-amor-e-um-jogo-perigoso/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "o-amor-e-um-jogo-perigoso/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "o-amor-e-um-jogo-perigoso/ep3.mp4" }
+    ]
+  },
+  {
     id: "sai-da-frente-eu-sou-o-rei-oculto",
     titulo: "Sai da Frente! Eu Sou o Rei Oculto",
     subtitulo: "",
