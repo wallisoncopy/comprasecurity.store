@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "sai-da-frente-eu-sou-o-rei-oculto",
+    titulo: "Sai da Frente! Eu Sou o Rei Oculto",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Realeza", "Casamento"],
+    duracao: "1h32",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Durante um voo para Nova York, Artur conhece Aline, herdeira da Throne Tech, que lhe propõe um casamento de fachada para escapar de um casamento arranjado. Ele recusa, mas aumenta seu investimento para 500 bilhões de reais. Após ser abandonado por Serena, Artur revela ser o CEO do Group Titan, apoia Aline e os dois decidem construir um novo futuro juntos.",
+    capa: "capas/sai-da-frente-eu-sou-o-rei-oculto.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=gCXCrD",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "sai-da-frente-eu-sou-o-rei-oculto/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "sai-da-frente-eu-sou-o-rei-oculto/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "sai-da-frente-eu-sou-o-rei-oculto/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "sai-da-frente-eu-sou-o-rei-oculto/ep4.mp4" }
+    ]
+  },
+  {
     id: "fiquem-com-o-seu-quarteto-eu-to-fora",
     titulo: "Fiquem com o Seu Quarteto, Eu Tô Fora",
     subtitulo: "",
