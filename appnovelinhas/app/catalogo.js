@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "fiquem-com-o-seu-quarteto-eu-to-fora",
+    titulo: "Fiquem com o Seu Quarteto, Eu Tô Fora",
+    subtitulo: "",
+    generos: ["Romance", "Casamento"],
+    duracao: "58 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Hazel planejou cada detalhe da viagem de motorhome para comemorar seu noivado com Gary, mas acabou dormindo numa almofada ao lado dos armários. Quando o motorhome parte sem ela, percebe o padrão: tudo para quatro, nunca para cinco. Então, decide se afastar de todos. Dois anos depois, Gary volta implorando por perdão, mas Hazel já construiu uma vida onde ninguém a deixa de fora.",
+    capa: "capas/fiquem-com-o-seu-quarteto-eu-to-fora.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=JF1Msu",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "fiquem-com-o-seu-quarteto-eu-to-fora/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "fiquem-com-o-seu-quarteto-eu-to-fora/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "fiquem-com-o-seu-quarteto-eu-to-fora/ep3.mp4" }
+    ]
+  },
+  {
     id: "o-piloto-que-virou-monstro",
     titulo: "O Piloto que Virou Monstro",
     subtitulo: "",
