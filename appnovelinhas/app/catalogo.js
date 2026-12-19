@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "de-pobre-a-rei-da-fortuna",
+    titulo: "De Pobre a Rei da Fortuna",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Realeza", "Vingança"],
+    duracao: "1h10",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Falido e traído, Darius quer ser o homem mais rico do mundo. Um poder alienígena desvaloriza todo o dinheiro em 100 milhões de vezes, mas seus US$ 7.900 continuam valendo o mesmo. De repente bilionário, ele choca a elite e vira um grande investidor.",
+    capa: "capas/de-pobre-a-rei-da-fortuna.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=fkdACq",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "de-pobre-a-rei-da-fortuna/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "de-pobre-a-rei-da-fortuna/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "de-pobre-a-rei-da-fortuna/ep3.mp4" }
+    ]
+  },
+  {
     id: "o-amor-e-um-jogo-perigoso",
     titulo: "O Amor é um Jogo Perigoso",
     subtitulo: "",
