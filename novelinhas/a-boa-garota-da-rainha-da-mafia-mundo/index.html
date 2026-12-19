@@ -146,14 +146,28 @@ fbq('track', 'PageView');
 
   <!-- OFERTA -->
   <div class="planos">
+    <div class="pl pl-v">
+      <span class="pl-tag">⭐ Mais escolhido</span>
+      <h3>VITALÍCIO: esta + <em>TODAS</em> as novelinhas</h3>
+      <img class="ban" src="/novelinhas/vitalicio-banner-usd.jpg" width="720" height="640" alt="Todas as novelinhas por US$ 10,00">
+      <div class="pl-it"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>A Boa Garota da Rainha da Máfia</strong> completa</span></div>
+      <div class="pl-it"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>Bobinho do Dragão + Casada com o Rei Dragão</strong> + todas as outras do app</span></div>
+      <div class="pl-it"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>Toda novelinha nova</strong> liberada pra você sem pagar nada</span></div>
+      <div class="pl-it"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>Sem mensalidade</strong>: paga 1 vez e assiste pra sempre</span></div>
+      <p class="anc">Separadas: <s>US$ 25,00</s></p>
+      <div class="pl-pr">US$ 10,00</div>
+      <span class="eco">✅ PAGAMENTO ÚNICO · VITALÍCIO</span>
+      <!-- checkouts Lowify: precisam ser <a> para o tracking repassar UTMs -->
+      <a class="pl-bt" href="https://checkout.lowify.com.br/checkout.php?product_id=890QER&intl=1">Quero todas por US$ 10,00</a>
+      <p class="gar" style="margin:10px 0 0">🔒 7 dias de garantia · cartão internacional, Apple Pay ou Google Pay · acesso imediato</p>
+    </div>
     <div class="pl pl-b">
       <span class="pl-tag g">Básico</span>
       <h3>Só esta novelinha</h3>
       <div class="pl-it"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span>A Boa Garota da Rainha da Máfia completa (todos os episódios)</span></div>
       <div class="pl-it"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span>Acesso vitalício · pagamento único</span></div>
       <div class="pl-pr" style="margin-top:10px">US$ 5,00</div>
-      <a class="pl-bt" href="https://checkout.lowify.com.br/checkout.php?product_id=vOTgIi&intl=1">Quero assistir por US$ 5,00</a>
-      <p class="gar" style="margin:10px 0 0">🔒 7 dias de garantia · cartão internacional, Apple Pay ou Google Pay</p>
+      <button type="button" class="pl-bt" id="abrir">Quero só esta por US$ 5,00</button>
     </div>
   </div>
 
@@ -191,14 +205,46 @@ fbq('track', 'PageView');
     <details class="fq"><summary>Como recebo meu acesso?</summary><p>Assim que o pagamento é aprovado, você recebe o acesso diretamente no seu WhatsApp.</p></details>
     <details class="fq"><summary>Precisa baixar algum aplicativo?</summary><p>Não. Você assiste direto pelo link, no celular, tablet ou computador.</p></details>
     <details class="fq"><summary>A novelinha está completa?</summary><p>Sim! Do primeiro ao último episódio, dublada em português, sem cortes.</p></details>
-    <details class="fq"><summary>Tenho que pagar mensalidade?</summary><p>Não. A novelinha é pagamento único e o acesso é vitalício: pode assistir quantas vezes quiser.</p></details>
-    <details class="fq"><summary>Quais as formas de pagamento?</summary><p>Cartão internacional, Apple Pay ou Google Pay, em ambiente 100% seguro. O valor é cobrado em dólar (US$ 5,00) e seu banco faz a conversão.</p></details>
+    <details class="fq"><summary>Tenho que pagar mensalidade?</summary><p>Não. A novelinha é pagamento único e o acesso é vitalício: pode assistir quantas vezes quiser. O Premium Vitalício (todas as novelinhas do app) também é pagamento único.</p></details>
+    <details class="fq"><summary>Qual a diferença do Premium?</summary><p>Com o Premium Vitalício (US$ 10,00, pagamento único) você assiste esta novelinha + todas as outras do nosso app, inclusive as novas que forem entrando — para sempre, sem mensalidade.</p></details>
+    <details class="fq"><summary>Quais as formas de pagamento?</summary><p>Cartão internacional, Apple Pay ou Google Pay, em ambiente 100% seguro. O valor é cobrado em dólar e seu banco faz a conversão.</p></details>
     <details class="fq"><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não ficar satisfeito, devolvemos 100% do seu dinheiro, sem perguntas.</p></details>
+  </div>
+</div>
+
+<!-- POPUP UPGRADE (R$5 → R$10) -->
+<div class="pop" id="pop">
+  <div class="pop-box">
+    <button class="x" id="fechar" aria-label="Fechar">&times;</button>
+    <span class="pb">🔥 Oferta liberada só agora</span>
+    <h3>Espera! Por só <em>+ US$ 5,00</em> você leva <em>TODAS</em> as novelinhas 😱</h3>
+    <img class="ban" src="/novelinhas/vitalicio-banner-usd.jpg" width="720" height="640" alt="Todas as novelinhas por US$ 10,00">
+    <p class="anc">Separadas: <s>US$ 25,00</s> + as que ainda vão lançar</p>
+    <div class="pp">US$ 10,00</div>
+    <span class="eco">✅ VITALÍCIO · você nunca mais paga nada</span><br>
+    <!-- checkouts Lowify: precisam ser <a> para o tracking repassar UTMs -->
+    <a class="bp" href="https://checkout.lowify.com.br/checkout.php?product_id=890QER&intl=1">SIM! QUERO TODAS POR US$ 10,00</a>
+    <p class="gar">🔒 7 dias de garantia · cartão internacional, Apple Pay ou Google Pay · acesso imediato</p>
+    <div class="inc">
+      <b>Você recebe na hora:</b>
+      <div class="ck"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>A Boa Garota da Rainha da Máfia</strong> completa (a que você escolheu)</span></div>
+      <div class="ck"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>Casada com o Rei Dragão + Bobinho do Dragão</strong> + todas as outras do app</span></div>
+      <div class="ck"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>Toda semana novelinha nova</strong> liberada para você sem pagar nada</span></div>
+      <div class="ck"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span>Assista no celular quando quiser, <strong>para sempre</strong></span></div>
+      <div class="ck"><i><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></i><span><strong>Sem mensalidade</strong> — paga 1 vez e nunca mais</span></div>
+    </div>
+    <a class="bs" href="https://checkout.lowify.com.br/checkout.php?product_id=vOTgIi&intl=1">Não, quero pagar US$5 só nesta série</a>
   </div>
 </div>
 
 <script>
 (function(){
+  var pop=document.getElementById('pop');
+  function abrir(){pop.classList.add('open');document.body.style.overflow='hidden'}
+  function fechar(){pop.classList.remove('open');document.body.style.overflow=''}
+  document.getElementById('abrir').addEventListener('click',abrir);
+  document.getElementById('fechar').addEventListener('click',fechar);
+  pop.addEventListener('click',function(e){if(e.target===pop)fechar()});
   var c=document.getElementById('car'),i=0,t=c.children.length;
   function go(n){i=(n+t)%t;c.style.transform='translateX(-'+i*100+'%)'}
   document.querySelectorAll('.car-b').forEach(function(b){b.addEventListener('click',function(){go(i+ +b.dataset.d)})});
