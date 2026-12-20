@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "ops-mandei-nude-ao-alfa-errado",
+    titulo: "Ops, Mandei Nude ao Alfa Errado",
+    subtitulo: "",
+    generos: ["Romance", "Lobos", "Bilionário"],
+    duracao: "1h33",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Na Academia dos Lobisomens, Mia é ridicularizada por ser a única sem espírito de lobo. Apaixonada por Dylan, herdeiro Alfa, ela envia uma mensagem ousada por impulso, mas acaba mandando para Damian, o irmão mais velho dele e seu maior inimigo!",
+    capa: "capas/ops-mandei-nude-ao-alfa-errado.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=bH5740",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "ops-mandei-nude-ao-alfa-errado/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "ops-mandei-nude-ao-alfa-errado/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "ops-mandei-nude-ao-alfa-errado/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "ops-mandei-nude-ao-alfa-errado/ep4.mp4" }
+    ]
+  },
+  {
     id: "patrimonio-secreto",
     titulo: "Patrimônio Secreto",
     subtitulo: "",
