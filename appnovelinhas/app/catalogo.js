@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "patrimonio-secreto",
+    titulo: "Patrimônio Secreto",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Casamento"],
+    duracao: "1h07",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Durante dez anos, o bilionário Nate escondeu sua fortuna e bancou em silêncio a ascensão da esposa. No aniversário de casamento, a filha dele é atacada por um cão solto pelo amante da esposa e pelo filho dos dois. Nate deixa a fachada de homem humilde e parte para o contra-ataque.",
+    capa: "capas/patrimonio-secreto.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=VfcP6X",
+    episodios: [
+      { titulo: "Parte 1", duracao: "22 min", video: "patrimonio-secreto/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "22 min", video: "patrimonio-secreto/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "22 min", video: "patrimonio-secreto/ep3.mp4" }
+    ]
+  },
+  {
     id: "de-pobre-a-rei-da-fortuna",
     titulo: "De Pobre a Rei da Fortuna",
     subtitulo: "",
