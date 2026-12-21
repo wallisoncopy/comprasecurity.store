@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "academia-das-feras-desejada-por-dois-irmaos-alfa",
+    titulo: "Academia das Feras: Desejada por Dois Irmãos Alfa",
+    subtitulo: "",
+    generos: ["Romance", "Lobos"],
+    duracao: "1h16",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Academia Pedra Cinzenta, uma escola para metamorfos dominada por predadores, Anna, uma coelha, acaba sendo ligada pela Pedra da Lua a dois companheiros predestinados: Asher, e seu irmão, Kain. Ela tem apenas trinta dias para escolher um deles, ou os três morrerão devido à reação do vínculo. Obrigados a morar juntos, os três acabam envolvidos em uma relação perigosa, marcada por rivalidade e desejo.",
+    capa: "capas/academia-das-feras-desejada-por-dois-irmaos-alfa.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=cp5wAh",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "academia-das-feras-desejada-por-dois-irmaos-alfa/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "academia-das-feras-desejada-por-dois-irmaos-alfa/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "academia-das-feras-desejada-por-dois-irmaos-alfa/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "19 min", video: "academia-das-feras-desejada-por-dois-irmaos-alfa/ep4.mp4" }
+    ]
+  },
+  {
     id: "ops-mandei-nude-ao-alfa-errado",
     titulo: "Ops, Mandei Nude ao Alfa Errado",
     subtitulo: "",
