@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "academia-de-metamorfos-2-no-cio-com-meu-parceiro-selvagem",
+    titulo: "Academia de Metamorfos 2: No Cio com Meu Parceiro Selvagem",
+    subtitulo: "",
+    generos: ["Romance", "Fantasia", "Realeza"],
+    duracao: "1h35",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Uma curva errada. Três metamorfos nus. Uma humana nada impressionada. Nora despreza o príncipe dragão, então ele inunda o campus com feromônios e coloca todos em cio-menos ela. Ela é imune. Ele fica obcecado. Agora Nora precisa escapar de inimigos ciumentos, lutar contra uma atração proibida e lidar com três homens poderosos que querem conquistar seu coração.",
+    capa: "capas/academia-de-metamorfos-2-no-cio-com-meu-parceiro-selvagem.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=HDBnEn",
+    episodios: [
+      { titulo: "Parte 1", duracao: "24 min", video: "academia-de-metamorfos-2-no-cio-com-meu-parceiro-selvagem/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "24 min", video: "academia-de-metamorfos-2-no-cio-com-meu-parceiro-selvagem/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "24 min", video: "academia-de-metamorfos-2-no-cio-com-meu-parceiro-selvagem/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "academia-de-metamorfos-2-no-cio-com-meu-parceiro-selvagem/ep4.mp4" }
+    ]
+  },
+  {
     id: "academia-das-feras-desejada-por-dois-irmaos-alfa",
     titulo: "Academia das Feras: Desejada por Dois Irmãos Alfa",
     subtitulo: "",
