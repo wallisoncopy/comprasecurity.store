@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "minha-cura-minha-esposa",
+    titulo: "Minha Cura, Minha Esposa",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário"],
+    duracao: "1h35",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Traída por seu marido, Irene é resgatada pelo bilionário Sebastian. Seu vício em sexo o leva a buscar casamento, enquanto sua filha Bella, que nunca fala com estranhos, se abre para Irene. Ela descobre que o respeito e o carinho dele são a única cura para seu coração partido.",
+    capa: "capas/minha-cura-minha-esposa.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=KPPttI",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "minha-cura-minha-esposa/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "minha-cura-minha-esposa/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "minha-cura-minha-esposa/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "minha-cura-minha-esposa/ep4.mp4" }
+    ]
+  },
+  {
     id: "refem-do-padrasto-do-meu-ex",
     titulo: "Refém do Padrasto do Meu Ex",
     subtitulo: "",
