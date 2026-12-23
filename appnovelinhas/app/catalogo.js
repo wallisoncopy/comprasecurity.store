@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "refem-do-padrasto-do-meu-ex",
+    titulo: "Refém do Padrasto do Meu Ex",
+    subtitulo: "",
+    generos: ["Romance", "Vingança"],
+    duracao: "1h33",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Traída no altar e vendida pelo ex, Ivy é entregue a Dario Mendoza, um temido chefe do cartel. Sem escapatória, ela mergulha em uma perigosa teia de desejo, poder e dependência nas regras implacáveis do submundo.",
+    capa: "capas/refem-do-padrasto-do-meu-ex.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=GxA9Re",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "refem-do-padrasto-do-meu-ex/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "refem-do-padrasto-do-meu-ex/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "refem-do-padrasto-do-meu-ex/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "refem-do-padrasto-do-meu-ex/ep4.mp4" }
+    ]
+  },
+  {
     id: "gravida-e-rejeitada-o-bilionario-implora-perdao",
     titulo: "Grávida e Rejeitada: O Bilionário Implora Perdão",
     subtitulo: "",
