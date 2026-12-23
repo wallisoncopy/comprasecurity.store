@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "gravida-e-rejeitada-o-bilionario-implora-perdao",
+    titulo: "Grávida e Rejeitada: O Bilionário Implora Perdão",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Gravidez", "Casamento"],
+    duracao: "1h17",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Após três anos com Eduardo, herdeiro da capital financeira do país, Sofia é abandonada grávida de seis semanas pela paixão antiga dele. Ela aceita um cheque de oito dígitos, vende tudo e foge para o Nordeste. Lá, descobre ser herdeira de um império agrícola, desmascara a rival em lives e leva a vila à riqueza. Eduardo vai atrás dela e vira “papai em treinamento”. Mas Sofia não volta atrás: ele pode ser pai, não marido. A fortuna dele foi construída por ela!",
+    capa: "capas/gravida-e-rejeitada-o-bilionario-implora-perdao.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=Wfb4yk",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "gravida-e-rejeitada-o-bilionario-implora-perdao/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "gravida-e-rejeitada-o-bilionario-implora-perdao/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "gravida-e-rejeitada-o-bilionario-implora-perdao/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "19 min", video: "gravida-e-rejeitada-o-bilionario-implora-perdao/ep4.mp4" }
+    ]
+  },
+  {
     id: "academia-de-metamorfos-2-no-cio-com-meu-parceiro-selvagem",
     titulo: "Academia de Metamorfos 2: No Cio com Meu Parceiro Selvagem",
     subtitulo: "",
