@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "nunca-me-pediu-para-ficar",
+    titulo: "Nunca Me Pediu para Ficar",
+    subtitulo: "",
+    generos: ["Romance", "Máfia", "Vingança", "Casamento"],
+    duracao: "1h18",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Noemi, que não falava, se casa com o mafioso Conner e suporta sua crueldade e traições. Maltratada pela sogra e pela amante do marido, ela tenta se divorciar a qualquer custo e retomar sua vida longe do marido violento.",
+    capa: "capas/nunca-me-pediu-para-ficar.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=IB6ZwS",
+    episodios: [
+      { titulo: "Parte 1", duracao: "19 min", video: "nunca-me-pediu-para-ficar/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "19 min", video: "nunca-me-pediu-para-ficar/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "19 min", video: "nunca-me-pediu-para-ficar/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "19 min", video: "nunca-me-pediu-para-ficar/ep4.mp4" }
+    ]
+  },
+  {
     id: "ela-salvou-sua-vida-ele-destruiu-a-dela",
     titulo: "Ela Salvou Sua Vida, Ele Destruiu a Dela",
     subtitulo: "",
