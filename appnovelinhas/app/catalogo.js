@@ -22,6 +22,25 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "ela-salvou-sua-vida-ele-destruiu-a-dela",
+    titulo: "Ela Salvou Sua Vida, Ele Destruiu a Dela",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Gravidez"],
+    duracao: "1h48",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Mia sacrifica tudo por Vance, seu amado moribundo, sem saber que ele é o maior herdeiro da Cidade Flutuante. Para devolver seu futuro, Mia se afasta sem contar que está grávida. Anos depois, o filho dos dois cruza seus caminhos novamente. Mas mentiras o viram contra ela, levando o garoto à morte. Desde então, Mia vive na dor de ter perdido o filho, enquanto Vance, ao descobrir a verdade, carregará o peso esmagador do arrependimento.",
+    capa: "capas/ela-salvou-sua-vida-ele-destruiu-a-dela.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=rBFGlz",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "ela-salvou-sua-vida-ele-destruiu-a-dela/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "ela-salvou-sua-vida-ele-destruiu-a-dela/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "ela-salvou-sua-vida-ele-destruiu-a-dela/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "21 min", video: "ela-salvou-sua-vida-ele-destruiu-a-dela/ep4.mp4" },
+      { titulo: "Parte 5", duracao: "21 min", video: "ela-salvou-sua-vida-ele-destruiu-a-dela/ep5.mp4" }
+    ]
+  },
+  {
     id: "minha-cura-minha-esposa",
     titulo: "Minha Cura, Minha Esposa",
     subtitulo: "",
