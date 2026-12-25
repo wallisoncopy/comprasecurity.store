@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-pequena-tigresa-do-papai",
+    titulo: "A Pequena Tigresa do Papai",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Gravidez"],
+    duracao: "1h33",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Abandonada num rio quando bebê, Ivy é salva por dois tigres. Anos depois, ela volta à cidade para encontrar os pais biológicos e resgata o bilionário Ethan de um acidente fatal. Grato, ele a adota, mudando o destino de toda a sua família.",
+    capa: "capas/a-pequena-tigresa-do-papai.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=WvGp6Z",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "a-pequena-tigresa-do-papai/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "a-pequena-tigresa-do-papai/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "a-pequena-tigresa-do-papai/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "23 min", video: "a-pequena-tigresa-do-papai/ep4.mp4" }
+    ]
+  },
+  {
     id: "nunca-me-pediu-para-ficar",
     titulo: "Nunca Me Pediu para Ficar",
     subtitulo: "",
