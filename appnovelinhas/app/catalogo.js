@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "tentaram-me-matar-no-natal-agora-vao-pagar",
+    titulo: "Tentaram Me Matar no Natal. Agora Vão Pagar!",
+    subtitulo: "",
+    generos: ["Romance", "Casamento"],
+    duracao: "56 min",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Todo Natal, a família da Claire faz pegadinha com ela pra fazer a irmã deprimida dela, Maddie, rir. No dia do casamento, eles envenenam o bolo, e o noivo Caleb filma ela morrendo por diversão. Claire sobrevive e volta pra vida deles com um novo testamento. Um por um, os que chamavam de brincadeira vão descobrir quanto custa ser a piada.",
+    capa: "capas/tentaram-me-matar-no-natal-agora-vao-pagar.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=GBewgI",
+    episodios: [
+      { titulo: "Parte 1", duracao: "18 min", video: "tentaram-me-matar-no-natal-agora-vao-pagar/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "18 min", video: "tentaram-me-matar-no-natal-agora-vao-pagar/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "18 min", video: "tentaram-me-matar-no-natal-agora-vao-pagar/ep3.mp4" }
+    ]
+  },
+  {
     id: "a-pequena-tigresa-do-papai",
     titulo: "A Pequena Tigresa do Papai",
     subtitulo: "",
