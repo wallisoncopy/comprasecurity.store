@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "virei-baba-do-filho-que-roubaram-de-mim",
+    titulo: "Virei Babá do Filho Que Roubaram de Mim",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Casamento"],
+    duracao: "1h27",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Para pagar o tratamento de leucemia da filha, Allison aceita trabalhar como babá na casa de um bilionário. Mas descobre que seu chefe é seu marido, que desapareceu há cinco anos e perdeu a memória! E o menino de quem ela cuida é o filho gêmeo que acreditava ter morrido ao nascer. Os dois foram roubados pela própria irmã de Allison, que agora é sua patroa!",
+    capa: "capas/virei-baba-do-filho-que-roubaram-de-mim.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=Ecvz9X",
+    episodios: [
+      { titulo: "Parte 1", duracao: "21 min", video: "virei-baba-do-filho-que-roubaram-de-mim/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "21 min", video: "virei-baba-do-filho-que-roubaram-de-mim/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "21 min", video: "virei-baba-do-filho-que-roubaram-de-mim/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "21 min", video: "virei-baba-do-filho-que-roubaram-de-mim/ep4.mp4" }
+    ]
+  },
+  {
     id: "de-estagiaria-abandonada-a-luna-do-alfa",
     titulo: "De Estagiária Abandonada a Luna do Alfa",
     subtitulo: "",
