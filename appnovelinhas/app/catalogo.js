@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "de-estagiaria-abandonada-a-luna-do-alfa",
+    titulo: "De Estagiária Abandonada a Luna do Alfa",
+    subtitulo: "",
+    generos: ["Romance", "Lobos", "Bilionário", "Realeza"],
+    duracao: "1h07",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Resgatada no meio do mato, Gemma, uma estagiária sem dinheiro, passa uma noite de paixão com o bilionário Caleb e acaba grávida. Mas, quando entra em trabalho de parto de repente, dá à luz dois lobinhos gêmeos e descobre que o pai deles é, na verdade, o Rei Alfa que esconde sua identidade na cidade!",
+    capa: "capas/de-estagiaria-abandonada-a-luna-do-alfa.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=DSgKeg",
+    episodios: [
+      { titulo: "Parte 1", duracao: "22 min", video: "de-estagiaria-abandonada-a-luna-do-alfa/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "22 min", video: "de-estagiaria-abandonada-a-luna-do-alfa/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "22 min", video: "de-estagiaria-abandonada-a-luna-do-alfa/ep3.mp4" }
+    ]
+  },
+  {
     id: "tentaram-me-matar-no-natal-agora-vao-pagar",
     titulo: "Tentaram Me Matar no Natal. Agora Vão Pagar!",
     subtitulo: "",
