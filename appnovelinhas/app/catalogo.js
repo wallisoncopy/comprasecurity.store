@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "a-noiva-trocada-do-rei",
+    titulo: "A Noiva Trocada do Rei",
+    subtitulo: "",
+    generos: ["Romance", "Realeza", "Casamento"],
+    duracao: "1h20",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "A bela Helena engana sua irmã gêmea Phoebe para tomar seu lugar como esposa do rei Menelau. Rejeitada pelo marido, Phoebe conquista seu amor e o da pequena Hermíone. Mas Helena sequestra a menina e foge com Páris para Troia, dando início à guerra mais lendária da história.",
+    capa: "capas/a-noiva-trocada-do-rei.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=9pgQzT",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "a-noiva-trocada-do-rei/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "a-noiva-trocada-do-rei/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "a-noiva-trocada-do-rei/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "a-noiva-trocada-do-rei/ep4.mp4" }
+    ]
+  },
+  {
     id: "virei-baba-do-filho-que-roubaram-de-mim",
     titulo: "Virei Babá do Filho Que Roubaram de Mim",
     subtitulo: "",
