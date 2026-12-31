@@ -29,7 +29,7 @@ window.CATALOGO = [
     duracao: "1h22",
     idioma: "Dublado",
     novo: true,
-    sinopse: "Se você não ficar 100% satisfeito com o acesso, devolvemos seu dinheiro integralmente em até 7 dias após a compra.",
+    sinopse: "Após um naufrágio, Ryan, chefe da segurança, fica preso numa ilha deserta com seis mulheres. Acusado por Brenda de espioná-las, ele é expulso, ativa o Sistema e começa a construir seu próprio paraíso. Enfrentando fome, sede, tufões e a tirania de Brenda, Ryan conquista a confiança delas.",
     capa: "capas/exilado-numa-ilha-deserta.jpg",
     checkout: "https://pay.lowify.com.br/checkout.php?product_id=RsCRZC",
     episodios: [
