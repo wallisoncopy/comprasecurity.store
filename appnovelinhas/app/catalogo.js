@@ -22,6 +22,23 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "como-conquistar-um-coroa",
+    titulo: "Como Conquistar um Coroa",
+    subtitulo: "",
+    generos: ["Romance", "CEO", "Amor Proibido"],
+    duracao: "1h11",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Uma mensagem vazada transforma a vida de Sofia em um pesadelo: estagiária da empresa, ela vê seus sentimentos pelo chefe, o poderoso CEO Rafael, expostos para todo o escritório. Humilhada, Sofia tenta esquecer o homem que nunca deveria desejar. Mas, quando ela se vê em perigo, é Rafael quem aparece para salvá-la, e os dois acabam dividindo o mesmo teto. Só existe um problema: Rafael é o melhor amigo do pai dela.",
+    capa: "capas/como-conquistar-um-coroa.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=h00708",
+    episodios: [
+      { titulo: "Parte 1", duracao: "23 min", video: "como-conquistar-um-coroa/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "23 min", video: "como-conquistar-um-coroa/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "23 min", video: "como-conquistar-um-coroa/ep3.mp4" }
+    ]
+  },
+  {
     id: "abra-seus-olhos-meu-marido-bilionario",
     titulo: "Abra Seus Olhos, Meu Marido Bilionário",
     subtitulo: "",
