@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "exilado-numa-ilha-deserta",
+    titulo: "Exilado numa Ilha Deserta,",
+    subtitulo: "",
+    generos: ["Romance"],
+    duracao: "1h22",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Se você não ficar 100% satisfeito com o acesso, devolvemos seu dinheiro integralmente em até 7 dias após a compra.",
+    capa: "capas/exilado-numa-ilha-deserta.jpg",
+    checkout: "https://pay.lowify.com.br/checkout.php?product_id=RsCRZC",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "exilado-numa-ilha-deserta/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "exilado-numa-ilha-deserta/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "exilado-numa-ilha-deserta/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "exilado-numa-ilha-deserta/ep4.mp4" }
+    ]
+  },
+  {
     id: "a-noiva-trocada-do-rei",
     titulo: "A Noiva Trocada do Rei",
     subtitulo: "",
