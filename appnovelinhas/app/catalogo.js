@@ -22,6 +22,24 @@ window.APP_CONFIG = {
 
 window.CATALOGO = [
   {
+    id: "abra-seus-olhos-meu-marido-bilionario",
+    titulo: "Abra Seus Olhos, Meu Marido Bilionário",
+    subtitulo: "",
+    generos: ["Romance", "Bilionário", "Casamento"],
+    duracao: "1h23",
+    idioma: "Dublado",
+    novo: true,
+    sinopse: "Clara Vilares está sem dinheiro e desesperada para pagar o tratamento médico da mãe. A família aceita ajudar, mas com uma condição cruel: Clara deve ocupar o lugar da irmã e se casar com Samuel Batista, um poderoso bilionário em coma após um grave acidente de carro. Sem alternativa, ela aceita, achando que será um casamento só no papel. Mas não vai demorar para o temido Samuel abrir os olhos.",
+    capa: "capas/abra-seus-olhos-meu-marido-bilionario.jpg",
+    checkout: "https://pay.lowify.com.br/checkout?product_id=5fdCpM",
+    episodios: [
+      { titulo: "Parte 1", duracao: "20 min", video: "abra-seus-olhos-meu-marido-bilionario/ep1.mp4" },
+      { titulo: "Parte 2", duracao: "20 min", video: "abra-seus-olhos-meu-marido-bilionario/ep2.mp4" },
+      { titulo: "Parte 3", duracao: "20 min", video: "abra-seus-olhos-meu-marido-bilionario/ep3.mp4" },
+      { titulo: "Parte 4", duracao: "20 min", video: "abra-seus-olhos-meu-marido-bilionario/ep4.mp4" }
+    ]
+  },
+  {
     id: "exilado-numa-ilha-deserta",
     titulo: "Exilado numa Ilha Deserta,",
     subtitulo: "",
